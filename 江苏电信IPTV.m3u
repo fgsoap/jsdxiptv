@@ -363,3 +363,68 @@ igmp://239.49.1.85:8000
 igmp://239.49.8.121:8000
 #EXTINF:-1 tvg-name="射阳新闻综合" group-title="新增 高清·待核验",射阳新闻综合HD
 igmp://239.49.0.158:8000
+
+# 2026-12-24 第二次更新，新增 30 条候选组播地址。保留原有 130 条，实际画质和收视权限以本地 IPTV 实播为准。
+# 参考 xisohi/CHINA-IPTV 的 Multicast/jiangsu/telecom.txt（6bbe80ba），对照 Yonsm/IPTV、terryllt/live_for_telecom、xcpab/iptvzu。
+# 多彩文体4K 原名欢笑剧场4K，乐游在旧节目表中也标为全纪实。
+# 6000 端口的 22 条高清备用线路另见 jn950/live、zhengyf07/zhengyf07.github.io 和 Wind5170/IPTV。
+#EXTINF:-1 tvg-name="多彩文体4K" group-title="新增 4K·待核验",多彩文体4K
+igmp://239.49.8.106:8000
+#EXTINF:-1 tvg-name="CCTV3" group-title="新增 央视·待核验",CCTV3HD（备用）
+igmp://239.49.0.28:8000
+#EXTINF:-1 tvg-name="CCTV5" group-title="新增 央视·待核验",CCTV5HD（备用）
+igmp://239.49.0.29:8000
+#EXTINF:-1 tvg-name="CCTV6" group-title="新增 央视·待核验",CCTV6HD（备用）
+igmp://239.49.0.73:8000
+#EXTINF:-1 tvg-name="动漫秀场" group-title="新增 高清·待核验",动漫秀场HD
+igmp://239.49.8.43:8028
+#EXTINF:-1 tvg-name="乐游" group-title="新增 高清·待核验",乐游HD
+igmp://239.49.8.44:8036
+#EXTINF:-1 tvg-name="游戏风云" group-title="新增 高清·待核验",游戏风云HD
+igmp://239.49.8.41:8012
+#EXTINF:-1 tvg-name="茶频道" group-title="新增 高清·待核验",茶频道HD
+igmp://239.49.0.146:8000
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视备用·待核验",CCTV1HD（6000端口）
+igmp://239.49.8.129:6000
+#EXTINF:-1 tvg-name="CCTV2" group-title="央视备用·待核验",CCTV2HD（6000端口）
+igmp://239.49.8.130:6000
+#EXTINF:-1 tvg-name="CCTV4" group-title="央视备用·待核验",CCTV4HD（6000端口）
+igmp://239.49.8.131:6000
+#EXTINF:-1 tvg-name="CCTV10" group-title="央视备用·待核验",CCTV10HD（6000端口）
+igmp://239.49.8.134:6000
+#EXTINF:-1 tvg-name="CCTV12" group-title="央视备用·待核验",CCTV12HD（6000端口）
+igmp://239.49.8.135:6000
+#EXTINF:-1 tvg-name="CCTV14" group-title="央视备用·待核验",CCTV14HD（6000端口）
+igmp://239.49.8.136:6000
+#EXTINF:-1 tvg-name="CCTV17" group-title="央视备用·待核验",CCTV17HD（6000端口）
+igmp://239.49.8.132:6000
+#EXTINF:-1 tvg-name="安徽卫视" group-title="卫视备用·待核验",安徽卫视HD（6000端口）
+igmp://239.49.8.204:6000
+#EXTINF:-1 tvg-name="北京卫视" group-title="卫视备用·待核验",北京卫视HD（6000端口）
+igmp://239.49.8.141:6000
+#EXTINF:-1 tvg-name="重庆卫视" group-title="卫视备用·待核验",重庆卫视HD（6000端口）
+igmp://239.49.8.149:6000
+#EXTINF:-1 tvg-name="东方卫视" group-title="卫视备用·待核验",东方卫视HD（6000端口）
+igmp://239.49.8.140:6000
+#EXTINF:-1 tvg-name="广东卫视" group-title="卫视备用·待核验",广东卫视HD（6000端口）
+igmp://239.49.8.143:6000
+#EXTINF:-1 tvg-name="河北卫视" group-title="卫视备用·待核验",河北卫视HD（6000端口）
+igmp://239.49.8.188:6000
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="卫视备用·待核验",黑龙江卫视HD（6000端口）
+igmp://239.49.8.144:6000
+#EXTINF:-1 tvg-name="湖北卫视" group-title="卫视备用·待核验",湖北卫视HD（6000端口）
+igmp://239.49.8.147:6000
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视备用·待核验",湖南卫视HD（6000端口）
+igmp://239.49.8.142:6000
+#EXTINF:-1 tvg-name="江苏卫视" group-title="卫视备用·待核验",江苏卫视HD（6000端口）
+igmp://239.49.8.138:6000
+#EXTINF:-1 tvg-name="江西卫视" group-title="卫视备用·待核验",江西卫视HD（6000端口）
+igmp://239.49.8.185:6000
+#EXTINF:-1 tvg-name="山东卫视" group-title="卫视备用·待核验",山东卫视HD（6000端口）
+igmp://239.49.8.146:6000
+#EXTINF:-1 tvg-name="深圳卫视" group-title="卫视备用·待核验",深圳卫视HD（6000端口）
+igmp://239.49.8.145:6000
+#EXTINF:-1 tvg-name="天津卫视" group-title="卫视备用·待核验",天津卫视HD（6000端口）
+igmp://239.49.8.148:6000
+#EXTINF:-1 tvg-name="浙江卫视" group-title="卫视备用·待核验",浙江卫视HD（6000端口）
+igmp://239.49.8.139:6000
