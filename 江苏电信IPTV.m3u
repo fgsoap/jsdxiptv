@@ -301,3 +301,65 @@ igmp://239.49.0.205:8000
 
 #EXTINF:-1, 文物宝库HD
 igmp://239.49.0.209:8000
+
+# 2026-12-24 补充 29 条江苏电信组播候选，沿用原有 igmp:// 格式。
+# 画质按来源标记，须在江苏电信 IPTV 组播网络实测。原有 101 条保留。
+# 来源：xcpab/iptvzu、xisohi/CHINA-IPTV、sumingyd/Telecom-Shandong-IPTV-List、Wind5170/IPTV。
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="新增 4K·待核验",江苏卫视4KSDR（备用）
+igmp://239.49.1.61:8000
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="新增 4K·待核验",江苏卫视4KHDR
+igmp://239.49.1.62:8000
+#EXTINF:-1 tvg-name="浙江卫视4K" group-title="新增 4K·待核验",浙江卫视4KHDR
+igmp://239.49.1.64:8000
+#EXTINF:-1 tvg-name="四川卫视4K" group-title="新增 4K·待核验",四川卫视4KHDR
+igmp://239.49.1.66:8000
+#EXTINF:-1 tvg-name="湖南卫视4K" group-title="新增 4K·待核验",湖南卫视4KHDR
+igmp://239.49.1.68:8000
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="新增 4K·待核验",东方卫视4KHDR
+igmp://239.49.1.70:8000
+#EXTINF:-1 tvg-name="山东卫视4K" group-title="新增 4K·待核验",山东卫视4KHDR
+igmp://239.49.1.72:8000
+#EXTINF:-1 tvg-name="天津卫视4K" group-title="新增 4K·待核验",天津卫视4KSDR
+igmp://239.49.1.97:8000
+#EXTINF:-1 tvg-name="天津卫视4K" group-title="新增 4K·待核验",天津卫视4KHDR
+igmp://239.49.1.98:8000
+#EXTINF:-1 tvg-name="辽宁卫视4K" group-title="新增 4K·待核验",辽宁卫视4KSDR
+igmp://239.49.1.99:8000
+#EXTINF:-1 tvg-name="辽宁卫视4K" group-title="新增 4K·待核验",辽宁卫视4KHDR
+igmp://239.49.1.100:8000
+#EXTINF:-1 tvg-name="江西卫视4K" group-title="新增 4K·待核验",江西卫视4KSDR
+igmp://239.49.1.101:8000
+#EXTINF:-1 tvg-name="江西卫视4K" group-title="新增 4K·待核验",江西卫视4KHDR
+igmp://239.49.1.102:8000
+#EXTINF:-1 tvg-name="重庆卫视4K" group-title="新增 4K·待核验",重庆卫视4KSDR
+igmp://239.49.1.103:8000
+#EXTINF:-1 tvg-name="重庆卫视4K" group-title="新增 4K·待核验",重庆卫视4KHDR
+igmp://239.49.1.104:8000
+#EXTINF:-1 tvg-name="贵州卫视4K" group-title="新增 4K·待核验",贵州卫视4KSDR
+igmp://239.49.1.105:8000
+#EXTINF:-1 tvg-name="贵州卫视4K" group-title="新增 4K·待核验",贵州卫视4KHDR
+igmp://239.49.1.106:8000
+#EXTINF:-1 tvg-name="CCTV13" group-title="新增 央视·待核验",CCTV13HD（备用）
+igmp://239.49.0.196:8000
+#EXTINF:-1 tvg-name="CCTV5" group-title="新增 央视·待核验",CCTV5HD（备用）
+igmp://239.49.0.206:8000
+#EXTINF:-1 tvg-name="CCTV1" group-title="新增 央视·待核验",CCTV1HD（备用）
+igmp://239.49.0.207:8000
+#EXTINF:-1 tvg-name="盐城新闻综合" group-title="新增 高清·待核验",盐城新闻综合HD
+igmp://239.49.8.30:8000
+#EXTINF:-1 tvg-name="第一财经" group-title="新增 高清·待核验",第一财经HD
+igmp://239.49.8.37:8000
+#EXTINF:-1 tvg-name="金坛综合" group-title="新增 高清·待核验",金坛综合HD
+igmp://239.49.1.54:8000
+#EXTINF:-1 tvg-name="财富天下" group-title="新增 高清·待核验",财富天下HD
+igmp://239.49.1.76:8000
+#EXTINF:-1 tvg-name="常州新闻综合" group-title="新增 高清·待核验",常州新闻综合HD
+igmp://239.49.1.83:8000
+#EXTINF:-1 tvg-name="常州都市" group-title="新增 高清·待核验",常州都市HD
+igmp://239.49.1.84:8000
+#EXTINF:-1 tvg-name="常州生活" group-title="新增 高清·待核验",常州生活HD
+igmp://239.49.1.85:8000
+#EXTINF:-1 tvg-name="好享购物" group-title="新增 高清·待核验",好享购物HD
+igmp://239.49.8.121:8000
+#EXTINF:-1 tvg-name="射阳新闻综合" group-title="新增 高清·待核验",射阳新闻综合HD
+igmp://239.49.0.158:8000
